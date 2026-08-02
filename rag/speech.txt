@@ -1,0 +1,38 @@
+BADAKALA YASWANTH
++91 7674097300 | yaswanth052002@gmail.com | LinkedIn | GitHub | Portfolio | Visakhapatnam
+PROFESSIONAL SUMMARY
+Software Engineer experienced in RESTful APIs, relational databases, backend development, software engineering
+principles, and production deployment.
+EDUCATION
+Andhra University Visakhapatnam, India
+Bachelor of Technology in Computer Science and Engineering June 2021 – June 2025
+EXPERIENCE
+UV Netware March 2026 – May 2026
+Software Developer Intern Visakhapatnam
+– Developed DataSphere with a team of 5 by designing RESTful APIs, implementing backend data processing
+modules, and supporting CSV, JSON, and Excel data ingestion workflows.
+– Developed StockSage by building React.js frontend modules, integrating portfolio tracking functionality, and
+implementing investment return calculation logic for financial analysis.
+– Processed Indian Electric Vehicle datasets from 2021 to 2024 across four vehicle segments through data
+extraction, cleaning, and segregation to produce structured market analysis reports.
+– Supported production deployment activities using Netlify by managing production builds, deployment
+configurations, and continuous delivery workflows.
+PROJECTS
+Agency AI | React.js, Tailwind CSS, Vite, Framer Motion, Web3Forms API
+– Developed a responsive agency landing page using React.js, Tailwind CSS, and Framer Motion by implementing
+reusable UI components, dark/light mode functionality, and animated user interactions.
+– Integrated the Web3Forms API for real-time contact form handling and improved frontend performance using
+Vite to support reliable user interactions and lead generation workflows.
+NeoWallet | React.js, Node.js, Express.js, JWT Authentication, MySQL, REST APIs
+– Developed a full-stack digital wallet using React.js, Node.js, Express.js, and MySQL by implementing JWT
+authentication, transaction management, and RESTful APIs for application data workflows.
+– Designed expense tracking modules and responsive financial dashboards to support transaction monitoring and
+spending analysis across the application.
+TECHNICAL SKILLS
+Programming Languages: Python, JavaScript, ILE, CLLE, SQL, DDS
+APIs & Databases: RESTful APIs, Relational Databases
+Database:MySQL, MongoDB Software Engineering: Software Engineering Principles, ILE Program Development,
+Unit Test Plans
+CERTIFICATIONS
+• Applied Agile development principles and tools through the McKinsey Forward Program, contributing to a 15%
+increase in team velocity on sprint tasks and improving overall SDLC efficiency.

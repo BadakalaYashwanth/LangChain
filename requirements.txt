@@ -1,0 +1,17 @@
+langchain-google-genai==4.3.2
+langchain-core==1.5.1
+streamlit==1.60.0
+python-dotenv==1.2.2
+langserve
+fastapi
+uvicorn
+sse_starlette
+bs4
+pypdf
+langchain-text-splitters
+langchain-community
+langchain
+langchain-classic
+langchain-ollama
+chromadb
+langchain-google-genai
