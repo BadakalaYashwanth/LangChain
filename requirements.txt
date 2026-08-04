@@ -15,3 +15,7 @@ langchain-classic
 langchain-ollama
 chromadb
 langchain-google-genai
+pypdf
+wikipedia
+arxiv
+langchainhub
